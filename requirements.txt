@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+peft
+trl
+accelerate
+bitsandbytes
+unsloth
+pydantic
+requests
+tqdm
+pyyaml
+llama-cpp-python
